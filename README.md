@@ -1,61 +1,50 @@
-Projectile Motion Simulation 
+Projectile Motion Simulation
 
 Description:
-
-  This project is a Python-based simulation of projectile motion. 
-  It allows the user to enter initial values and visually see how an object moves when thrown at an angle.
+This project presents a Python-based simulation designed to demonstrate the principles of projectile motion. The system allows users to input key initial parameters and observe the resulting trajectory of an object launched at a specified angle under the influence of gravity.
 
 Features:
 
-User input for:
-  Speed (m/s)
-  Angle (degrees)
-  Gravity (m/s²)
+User-defined inputs for:
+Initial velocity (m/s)
+Launch angle (degrees)
+Gravitational acceleration (m/s²)
+Real-time graphical visualization of projectile motion
+Interactive interface for enhanced user experience
 
-Real-time animation of projectile motion
+Output Parameters:
+The simulation calculates and displays:
 
-Displays:
-
-  Range (distance)
-  Maximum height
-  Time of flight
-
+Horizontal range (total distance traveled)
+Maximum height achieved
+Total time of flight
 
 Technologies Used:
 
-  Python
-  Pygame
-  pygame_gui
+Python
+Pygame
+pygame_gui
 
+Methodology:
+The simulation applies standard kinematic equations of motion to compute trajectory parameters. The motion is rendered dynamically using Pygame, providing a visual representation alongside numerical results.
 
-How to Run:
+Installation and Execution:
 
- 1.Install required libraries:
+Install the required libraries:
 
-   pip install pygame pygame_gui
-   
- 2.Run the program:
+pip install pygame pygame_gui
 
-   python main.py
-   
+Execute the program:
 
-How to Use:
+python main.py
 
- 1. Enter values in the input boxes
- 2. Click **START**
- 3. Observe the motion and results on screen
+Usage Instructions:
 
-Output:
+Enter the required input values in the provided fields
+Click the START button to initiate the simulation
+Observe the trajectory and corresponding calculated results displayed on the screen
 
-The program calculates and displays:
+Authors:
 
-  Total horizontal distance (Range)
-  Maximum height reached
-  Total time the object stays in air
-
-
-Author:
-
-  LAIBA NASIR
-  
-  ASMA BATOOL
+Laiba Nasir
+Asma Batool
